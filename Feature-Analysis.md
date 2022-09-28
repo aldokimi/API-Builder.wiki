@@ -43,6 +43,7 @@ this going to be a form that is responsible to create or update a project’s da
 
 ## User data changes history: 
 since a new file will be created every time the user creates or updates a file {Which is a difficult process and requires a lot of human resources to fully accomplish → can be extended in the future if needed}, the history of the project will be stored and the user can view and review or restore any of the histories.
+So there will be a directory for every user on the server, inside the user's directory there will be a directory for every project, and we will store the version of our files (and the database will store the latest version, the versions are numerically ordered stored, so if the latest version is 4 the previous one is 3 and the name of the file will be 3.json for example), when we update our history we update the project version on the database and we will create a new file inside the project directory with the new version.
 
 # Additional features (maybe features)
 
