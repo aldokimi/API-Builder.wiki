@@ -5,11 +5,16 @@ Our website will simple minimalistic design to portray the functionalities well.
 This shows the expected Login/Register pages of our Website. The user will be able to sign-up, login, and 
 recover their lost password incase they signed up with us already. These are necessary pages as most the
 functionalities of our website complete depend on a logged-in user.
+![Login-Register](https://user-images.githubusercontent.com/99287718/194816169-c17f83da-0dce-4e08-b350-86642769a7f9.png)
+
 
 ## Home pages:
 This shows the main interface the logged-in/logged-out users are greeted with. Only difference is that a
 logged out user can only test our website's capabilities.
 
+
+
 ## Project pages:
 This shows the page where the user can see their own projects, and a page where they can modify / delete 
 a specific project.
+
