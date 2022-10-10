@@ -21,3 +21,4 @@ logged out user can only test our website's capabilities.
 ## Project pages:
 This shows the page where the user can see their own projects, and a page where they can modify / delete 
 a specific project.
+![PP-P-NP](https://user-images.githubusercontent.com/99287718/194817675-0edaeb87-0da1-432e-b9b5-bfd4a559ab3d.png)
