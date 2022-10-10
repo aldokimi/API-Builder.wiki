@@ -13,6 +13,7 @@ functionalities of our website complete depend on a logged-in user.
 ## Home pages:
 This shows the main interface the logged-in/logged-out users are greeted with. Only difference is that a
 logged out user can only test our website's capabilities.
+![BeforeLogin-AfterLogin](https://user-images.githubusercontent.com/99287718/194817382-8ae80a43-fb01-43ac-b35e-52d1ee95f679.png)
 
 
 
