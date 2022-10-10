@@ -1,11 +1,13 @@
 # Expected outcome of the UI-Design
 Our website will simple minimalistic design to portray the functionalities well.
 
+
 ## Login/Register pages:
 This shows the expected Login/Register pages of our Website. The user will be able to sign-up, login, and 
 recover their lost password incase they signed up with us already. These are necessary pages as most the
 functionalities of our website complete depend on a logged-in user.
-![Login-Register](https://user-images.githubusercontent.com/99287718/194816169-c17f83da-0dce-4e08-b350-86642769a7f9.png)
+![Login-Register-Forgot-Reset](https://user-images.githubusercontent.com/99287718/194816938-3885f0e9-7962-4b5f-843f-207d0ee9749e.png)
+
 
 
 ## Home pages:
